@@ -12,6 +12,16 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/thimira20011/git-hearth">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./hearth/hearth-dark.gif" />
+      <source media="(prefers-color-scheme: light)" srcset="./hearth/hearth-light.gif" />
+      <img src="./hearth/hearth-dark.gif" width="100%" alt="Pixel-art RPG campfire camp shaped by my GitHub activity" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <strong>NearU engineering highlight</strong><br />
   Led a four-person team and cut the backend container image by <strong>49% (213 MB → 108 MB)</strong> using Ubuntu Chiseled.
   <a href="https://github.com/Nearu-Project-SUSL/NearU-Backend/blob/HEAD/Dockerfile">View the Dockerfile →</a>
@@ -81,15 +91,6 @@ flowchart LR
 <p align="center">
   <a href="https://github.com/egorthinks/git-bonsai"><img src="./bonsai/bonsai.gif" width="44%" alt="Pixel-art bonsai shaped by my GitHub history" /></a>
   <a href="https://github.com/yalongwastaken/git-koi"><img src="./koi/koi.gif" width="44%" alt="Animated Asagi koi based on my public GitHub activity" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/thimira20011/git-hearth">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./hearth/hearth-dark.gif" />
-      <img src="./hearth/hearth-light.gif" width="480" alt="Pixel-art RPG campfire camp shaped by my GitHub activity" />
-    </picture>
-  </a>
 </p>
 
 <p align="center">
