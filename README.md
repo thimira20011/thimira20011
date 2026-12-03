@@ -84,6 +84,15 @@ flowchart LR
 </p>
 
 <p align="center">
+  <a href="https://github.com/thimira20011/git-hearth">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./hearth/hearth-dark.gif" />
+      <img src="./hearth/hearth-light.gif" width="480" alt="Pixel-art RPG campfire camp shaped by my GitHub activity" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/thimira20011#year-list-container">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=thimira20011&amp;hide_border=true&amp;timezone=Asia%2FColombo&amp;card_width=620&amp;card_height=180&amp;disable_animations=true&amp;theme=dark&amp;background=0D1117&amp;ring=58A6FF&amp;fire=58A6FF&amp;currStreakLabel=79C0FF" />
