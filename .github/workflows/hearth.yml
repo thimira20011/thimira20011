@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: thimira20011/git-hearth@46fb3d5178ed498923ef202b388007e9d08ee9db # v0.1.0
+      - uses: thimira20011/git-hearth@e9042f285e8c68c439532e7efa263125065e22a1 # v0.2.0
         with:
           theme: both
           format: gif
